@@ -1,0 +1,24 @@
+{
+  "contacts": [
+    {
+      "name": "Ananya ",
+      "email": "Ananya@example.com",
+      "userId": "1",
+      "id": "1"
+    },
+    {
+      "name": "Piyush Gupta",
+      "email": "ayushbarbate12@gmail.com",
+      "userId": "1",
+      "id": "299a"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "admin",
+      "email": "admin@example.com",
+      "password": "password123"
+    }
+  ]
+}
